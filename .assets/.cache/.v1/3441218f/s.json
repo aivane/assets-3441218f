@@ -1,1 +1,1 @@
-{"run":"51063415809","url":"https://poultry-rats-threatened-trainers.trycloudflare.com","port":"8080","health":"ok-200","restarts":0,"up":8587,"ts":1797952921,"status":"running","err":"ValueError: Peer id invalid: -1004477855734","next":"","next_ts":0}
+{"run":"51063415809","url":"https://poultry-rats-threatened-trainers.trycloudflare.com","port":"8080","health":"ok-200","restarts":0,"up":8890,"ts":1797953224,"status":"running","err":"ValueError: Peer id invalid: -1004477855734","next":"","next_ts":0}
